@@ -343,10 +343,6 @@ dataset_img_path = "coco_dataset/val2017"
 
 如果你的数据集不是 COCO 格式，就不要用这个入口，直接使用 `get_map.py` 跑 VOC mAP 即可。
 
-### UI Folder
-
-项目里还有 `UI/` 目录，这是旧版桌面界面相关代码。当前更推荐使用 `web.py` 的网页版，因为网页版路径已经整理过，运行和演示都更直接。除非需要专门展示桌面端界面，否则不建议优先运行 `UI/` 里的代码。
-
 ## GitHub Notes
 
 以下内容不会上传到 GitHub：
